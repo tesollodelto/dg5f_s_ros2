@@ -1,13 +1,19 @@
-# DG5F-S ROS 2
+# TESOLLO DG-5F-S ROS 2
 
 [![CI](https://github.com/tesollodelto/dg5f_s_ros2/actions/workflows/ci.yml/badge.svg)](https://github.com/tesollodelto/dg5f_s_ros2/actions/workflows/ci.yml)
 ![ROS 2 Humble](https://img.shields.io/badge/ROS_2-Humble-blue?logo=ros)
 ![ROS 2 Jazzy](https://img.shields.io/badge/ROS_2-Jazzy-blue?logo=ros)
 ![ROS 2 Lyrical](https://img.shields.io/badge/ROS_2-Lyrical-orange?logo=ros)
 
-ROS 2 packages for the **Delto Gripper DG5F-S** (5-finger robotic hand, small version, left/right).
+Official ROS 2 packages for the **TESOLLO DG-5F-S**, a compact 5-finger dexterous robotic hand optimized for humanoid platforms.
 
-Supports both **20-DOF** and **15-DOF** variants.
+Supports both **20-DOF** and **15-DOF** variants. This repository provides ROS 2 resources for simulation and real-hardware integration, including **URDF/Xacro robot descriptions, ros2_control hardware interfaces, Gazebo simulation, RViz visualization, and MoveIt 2 configurations**.
+
+### Resources
+
+- [DG-5F-S Product Page](https://www.tesollo.com/products/grippers/dg-5f-s)
+- [TESOLLO ROS 2 Documentation](https://tesollodelto.github.io/tesollo_ros2/)
+- [TESOLLO ROS 2 Repository](https://github.com/tesollodelto/tesollo_ros2)
 
 ## Packages
 
